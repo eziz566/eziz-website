@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Eziz | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 10%;
+    background: #111b2e;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero span {
+    color: #38bdf8;
+}
+
+.hero p {
+    color: #aab6ca;
+    font-size: 19px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 28px;
+    background: #0284c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #38bdf8;
+}
+
+section p {
+    color: #b8c3d6;
+    line-height: 1.8;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #17243a;
+    padding: 20px 30px;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111b2e;
+    color: #aab6ca;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px;
+}
+
+.skill-card {
+    background: #243449;
+    padding: 25px;
+    border-radius: 15px;
+    width: 200px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    background: #3478f6;
+}
+.profile {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 4px solid #38bdf8;
+    margin-bottom: 25px;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.3);
+}
+.contact-btn {
+    display: inline-block;
+    background: #3478f6;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.contact-btn:hover {
+    background: #38bdf8;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">EZIZ.</div>
+
+    <div>
+        <a href=" ">Home</a >
+        <a href="#about">About</a >
+        <a href="#skills">Skills</a >
+        <a href="#contact">Contact</a >
+    </div>
+</nav>
+
+<div class="hero" id="home">
+    <img src="profile.jpg.jpg" alt="Eziz" class="profile">
+    <h1>Hello, I'm <span>Eziz</span></h1>
+
+    <p>Welcome to my personal portfolio website.</p >
+
+    <a href="#about" class="button">Discover More</a >
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I'm a student who loves learning new things,
+        exploring technology and building my future.
+    </p >
+</section>
+
+<section id="skills">
+    <h2>My Interests</h2>
+
+    <div class="skills">
+        <div class="skills-container">
+
+    <div class="skill-card">
+        <h3>Technology</h3>
+        <p>Interested in computers and web development.</p >
+    </div>
+
+    <div class="skill-card">
+        <h3>Languages</h3>
+        <p>Learning Chinese and English.</p >
+    </div>
+
+    <div class="skill-card">
+        <h3>Education</h3>
+        <p>Always learning something new.</p >
+    </div>
+
+</div>
+    </div>
+</section>
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Learning web page structure.</p >
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Learning website design.</p >
+        </div>
+
+        <div class="skill-card">
+            <h3>Chinese</h3>
+            <p>Learning Chinese language.</p >
+        </div>
+    </div>
+</section>
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <p>Feel free to contact me:</p >
+
+<a href="ezizatayev639@gmail.com" class="contact-btn">
+    Send Me an Email
+</a >
+</section>
+
+<footer>
+    © 2026 Eziz. All Rights Reserved.
+</footer>
+
+</body>
+</html>
